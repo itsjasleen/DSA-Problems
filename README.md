@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/itsjasleen/DSA-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0055-jump-game](https://github.com/itsjasleen/DSA-Problems/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [0090-subsets-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/itsjasleen/DSA-Problems/tree/master/0120-triangle) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/itsjasleen/DSA-Problems/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/itsjasleen/DSA-Problems/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/itsjasleen/DSA-Problems/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/itsjasleen/DSA-Problems/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/itsjasleen/DSA-Problems/tree/master/0070-climbing-stairs) |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0044-wildcard-matching](https://github.com/itsjasleen/DSA-Problems/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/itsjasleen/DSA-Problems/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/itsjasleen/DSA-Problems/tree/master/0455-assign-cookies) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/itsjasleen/DSA-Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
