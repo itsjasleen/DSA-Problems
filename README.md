@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/itsjasleen/DSA-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0055-jump-game](https://github.com/itsjasleen/DSA-Problems/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/itsjasleen/DSA-Problems/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [0090-subsets-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0090-subsets-ii) |
 | [0120-triangle](https://github.com/itsjasleen/DSA-Problems/tree/master/0120-triangle) |
