@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/itsjasleen/DSA-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0055-jump-game](https://github.com/itsjasleen/DSA-Problems/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/itsjasleen/DSA-Problems/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/itsjasleen/DSA-Problems/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [0090-subsets-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0090-subsets-ii) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/itsjasleen/DSA-Problems/tree/master/0056-merge-intervals) |
 | [0368-largest-divisible-subset](https://github.com/itsjasleen/DSA-Problems/tree/master/0368-largest-divisible-subset) |
 | [0435-non-overlapping-intervals](https://github.com/itsjasleen/DSA-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/itsjasleen/DSA-Problems/tree/master/0455-assign-cookies) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/itsjasleen/DSA-Problems/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/itsjasleen/DSA-Problems/tree/master/0455-assign-cookies) |
 ## Bracket Sequences
 |  |
