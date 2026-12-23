@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/itsjasleen/DSA-Problems/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/itsjasleen/DSA-Problems/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/itsjasleen/DSA-Problems/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1903-largest-odd-number-in-string](https://github.com/itsjasleen/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2484-count-palindromic-subsequences](https://github.com/itsjasleen/DSA-Problems/tree/master/2484-count-palindromic-subsequences) |
 ## Depth-First Search
 |  |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/itsjasleen/DSA-Problems/tree/master/0189-rotate-array) |
 | [0368-largest-divisible-subset](https://github.com/itsjasleen/DSA-Problems/tree/master/0368-largest-divisible-subset) |
 | [1486-xor-operation-in-an-array](https://github.com/itsjasleen/DSA-Problems/tree/master/1486-xor-operation-in-an-array) |
+| [1903-largest-odd-number-in-string](https://github.com/itsjasleen/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2652-sum-multiples](https://github.com/itsjasleen/DSA-Problems/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/itsjasleen/DSA-Problems/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Bit Manipulation
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/itsjasleen/DSA-Problems/tree/master/0455-assign-cookies) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/itsjasleen/DSA-Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0860-lemonade-change](https://github.com/itsjasleen/DSA-Problems/tree/master/0860-lemonade-change) |
+| [1903-largest-odd-number-in-string](https://github.com/itsjasleen/DSA-Problems/tree/master/1903-largest-odd-number-in-string) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/itsjasleen/DSA-Problems/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Knapsack Problem
 |  |
