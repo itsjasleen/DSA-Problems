@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/itsjasleen/DSA-Problems/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/itsjasleen/DSA-Problems/tree/master/0583-delete-operation-for-two-strings) |
 | [0721-accounts-merge](https://github.com/itsjasleen/DSA-Problems/tree/master/0721-accounts-merge) |
+| [0796-rotate-string](https://github.com/itsjasleen/DSA-Problems/tree/master/0796-rotate-string) |
 | [1048-longest-string-chain](https://github.com/itsjasleen/DSA-Problems/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/itsjasleen/DSA-Problems/tree/master/1092-shortest-common-supersequence) |
 | [1106-parsing-a-boolean-expression](https://github.com/itsjasleen/DSA-Problems/tree/master/1106-parsing-a-boolean-expression) |
@@ -337,4 +338,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/itsjasleen/DSA-Problems/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/itsjasleen/DSA-Problems/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
