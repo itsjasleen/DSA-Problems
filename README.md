@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/itsjasleen/DSA-Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0054-spiral-matrix](https://github.com/itsjasleen/DSA-Problems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/itsjasleen/DSA-Problems/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/itsjasleen/DSA-Problems/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/itsjasleen/DSA-Problems/tree/master/0057-insert-interval) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/itsjasleen/DSA-Problems/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/itsjasleen/DSA-Problems/tree/master/0063-unique-paths-ii) |
 | [0778-swim-in-rising-water](https://github.com/itsjasleen/DSA-Problems/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/itsjasleen/DSA-Problems/tree/master/0827-making-a-large-island) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/itsjasleen/DSA-Problems/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/itsjasleen/DSA-Problems/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2974-minimum-number-game](https://github.com/itsjasleen/DSA-Problems/tree/master/2974-minimum-number-game) |
 ## Biconnected Component
